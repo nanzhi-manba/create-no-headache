@@ -9,6 +9,7 @@
 - **Ponder / Catnip**：`net.createmod.ponder:Ponder-Forge-1.20.1:1.0.91`（`maven.createmod.net`）
 - **Flywheel 1.0**：API `dev.engine-room.flywheel:flywheel-forge-api-1.20.1:1.0.5`（`compileOnly`），实现 `flywheel-forge-1.20.1:1.0.5`（`runtimeOnly`）
 - **Registrate**：`com.tterrag.registrate:Registrate:MC1.20-1.3.3`（`maven.tterrag.com`）
+- **MixinExtras**：`io.github.llamalad7:mixinextras-forge:0.4.1`（`runtimeOnly`，Create 6.0.8 有 9 个 Mixin 依赖它且 `:slim` 未内嵌）
 
 ## 2. 本地已映射（Mojang 名）JAR 与查证方式
 - `fg.deobf` 产物目录：`C:\Users\ZLK\.gradle\caches\forge_gradle\deobf_dependencies\`
