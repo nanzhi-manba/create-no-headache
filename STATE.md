@@ -15,7 +15,7 @@
 
 ## 3. 已冻结接口与全局约定
 - **平台**：Minecraft 1.20.1 + Forge 47.4.32（兼容 `[47.4,)`）+ JDK 17 + Create 6.0.8-291
-- **标识**：`Create: No Headache` / `mod_id` = `create_no_headache` / `<pkg>` = `com.nanzhi.createnoheadache`
+- **标识**：`Create: No Headache` / `mod_id` = `create_no_headache` / `<pkg>` = `com.nanzhi.createnoheadache` / 协议 `LGPL-3.0`（公开仓）
 - **真值缓存**：`docs/api-notes.md`（已建，含已核实 Maven 坐标与 `KineticBlockEntity` 签名）
 - **拦截实测结论**：Claude Code v2.1.355 中 `permissions.deny` 的 `Read(...)` 会连 `Grep` 一并拦截，故 `.claude/settings.json` 仅封 `logs/**` 与 `run/crash-reports/**`
 
