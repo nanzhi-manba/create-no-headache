@@ -1,6 +1,7 @@
 .gradle/
 build/
 run/
+run-data/
 runs/
 out/
 .idea/

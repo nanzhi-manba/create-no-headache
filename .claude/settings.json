@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./logs/**)",
+      "Read(./run/logs/**)",
+      "Read(./run/crash-reports/**)"
+    ]
+  }
+}
