@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+runs/
+out/
+.idea/
+*.iml
+.vscode/
+.claude/settings.local.json
+mcp-modlens.json
+logs/
+*.log
+hs_err_pid*.log
